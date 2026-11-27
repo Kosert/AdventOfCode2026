@@ -1,0 +1,1 @@
+My implementation of tasks from Advent of Code 2026 edition. Implemented using Kotlin JVM.
