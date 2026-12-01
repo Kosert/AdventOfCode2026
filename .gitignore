@@ -40,3 +40,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Ignore player inputs, keep test inputs
+src/main/kotlin/day*/Day*Input.kt
+!src/main/kotlin/day*/Day*TestInput.kt
