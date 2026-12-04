@@ -6,7 +6,7 @@ import kotlin.test.Test
 class Day4Part1Test : MultipleCasesTest<String, Int>() {
 
     override val testData: List<Pair<String, Int>> = listOf(
-        day4TestInput to TODO(),
+        day4TestInput to 16,
     )
 
     override fun execute(input: String) = day4Part1(input)
