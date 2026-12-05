@@ -3,10 +3,10 @@ package day05
 import MultipleCasesTest
 import kotlin.test.Test
 
-class Day5Part2Test : MultipleCasesTest<String, Long>() {
+class Day5Part2Test : MultipleCasesTest<String, Int>() {
 
-    override val testData: List<Pair<String, Long>> = listOf(
-        day5TestInput to TODO(),
+    override val testData: List<Pair<String, Int>> = listOf(
+        day5TestInput to 35332647,
     )
 
     override fun execute(input: String) = day5Part2(input)
