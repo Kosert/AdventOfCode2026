@@ -1,6 +1,8 @@
 package utils
 
 import kotlin.math.absoluteValue
+import kotlin.math.pow
+import kotlin.math.sqrt
 
 typealias List2D<T> = List<List<T>>
 
@@ -30,6 +32,10 @@ fun Position.manhattanDistance(other: Pair<Int, Int>): Int {
 
 fun Pair<Long, Long>.manhattanDistance(other: Pair<Long, Long>): Long {
     return (this.x - other.x).absoluteValue + (this.y - other.y).absoluteValue
+}
+
+fun Position.distance(other: Pair<Int, Int>): Double {
+    return sqrt((this.x - other.x).toDouble().pow(2) + (this.y - other.y).toDouble().pow(2))
 }
 
 fun Position.moved(dir: Dir) = Position(this.x + dir.x, this.y + dir.y)
