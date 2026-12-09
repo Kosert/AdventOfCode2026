@@ -1,6 +1,8 @@
 package utils
 
-fun <T : Any?> T.println() = also { println(this) }
+fun <T : Any?> T.println(label: String? = null) = also {
+    kotlin.io.println(label?.let { "$it: " }.orEmpty() + this.toString())
+}
 
 fun <T> List<T>.dropIndex(index: Int): List<T> = subList(0, index) + subList(index + 1, this.size)
 

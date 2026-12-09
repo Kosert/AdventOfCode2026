@@ -12,6 +12,10 @@ import day07.day7Part2
 import day08.day8Input
 import day08.day8Part1
 import day08.day8Part2
+import day09.day9Input
+import day09.day9Part1
+import day09.day9Part2
+import day09.day9TestInput
 import utils.println
 import kotlin.time.measureTime
 
@@ -19,7 +23,7 @@ import kotlin.time.measureTime
 fun main() {
 
     measureTime {
-        day8Part2(day8Input).println()
+        day9Part2(day9Input).println()
     }.println()
 
 }

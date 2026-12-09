@@ -9,6 +9,12 @@ enum class Dir(val x: Int, val y: Int, val symbol: Char) {
     ;
 
     fun turned() = entries.getOrNull((this.ordinal + 1)) ?: UP
+    fun opposite() = when (this) {
+        UP -> DOWN
+        DOWN -> UP
+        RIGHT -> LEFT
+        LEFT -> RIGHT
+    }
 
     companion object {
         fun fromSymbol(char: Char) = entries.first { it.symbol == char }
